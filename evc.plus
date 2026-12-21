@@ -1,0 +1,22 @@
+my_pin = 2022
+balance = 200.0
+my_number = 619089192
+pin = int(input("please enter your pin"))
+if pin == my_pin:
+    print("======welcome EVC-PLUS======")
+    print("1. itus haraaga")
+    print("2. kaarka hadalka")
+    print("3. bixi biil")
+    print("4. u wareeji EVC-PLUS")
+    print("5. warbixin kooban")
+    print("6. salaam bank")
+    print("7. maareynta")
+    print("8. TAAJ")
+    option = int(input(""))
+    if option == 1:
+        print("haraagaagu waa", balance )
+    elif option == 2:
+        print("1. ku shubo ku hadal ")
+        print("2. ugu shub ku hadal ")
+else:
+    print("nambarka pinka waa khalad")
